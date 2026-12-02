@@ -27,4 +27,4 @@ Spec2TC uses AI to generate structured test cases, allowing QA engineers to focu
 
 ## Result
 
-Reduced test case drafting time by over 50% in actual QA workflow.
+Not measured yet. A public golden set and observed adoption numbers will be added here.
